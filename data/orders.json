@@ -1,0 +1,57 @@
+
+[
+  {
+    "order_id": "ORD1001",
+    "customer_id": "CUST001",
+    "customer_name": "Rahul Sharma",
+    "products": [
+      {
+        "product_id": 1,
+        "product_name": "HP Pavilion 15",
+        "quantity": 1,
+        "unit_price": 55000
+      }
+    ],
+    "total_amount": 55000,
+    "order_date": "2026-12-15",
+    "status": "Shipped",
+    "delivery_address": "Kolkata, West Bengal, India",
+    "expected_delivery": "2026-12-23"
+  },
+  {
+    "order_id": "ORD1002",
+    "customer_id": "CUST002",
+    "customer_name": "Priya Verma",
+    "products": [
+      {
+        "product_id": 5,
+        "product_name": "iPhone 15",
+        "quantity": 1,
+        "unit_price": 59000
+      }
+    ],
+    "total_amount": 59000,
+    "order_date": "2026-12-17",
+    "status": "Processing",
+    "delivery_address": "Delhi, India",
+    "expected_delivery": "2026-12-25"
+  },
+  {
+    "order_id": "ORD1003",
+    "customer_id": "CUST003",
+    "customer_name": "Amit Kumar",
+    "products": [
+      {
+        "product_id": 2,
+        "product_name": "Lenovo IdeaPad Slim 5",
+        "quantity": 1,
+        "unit_price": 58000
+      }
+    ],
+    "total_amount": 58000,
+    "order_date": "2026-12-10",
+    "status": "Delivered",
+    "delivery_address": "Mumbai, Maharashtra, India",
+    "expected_delivery": "2026-12-16"
+  }
+]
